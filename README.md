@@ -19,7 +19,7 @@ raises `RuntimeError` if the program is not found.
 ## Install
 
 ```bash
-uv add "scuti-ocr-tesseract @ git+https://github.com/ScutiModelServices/OCR_Tesseract_Model.git"
+uv add "scuti-ocr-tesseract @ git+https://github.com/ModelLibraries/scuti_ocr_tesseract.git"
 ```
 
 ## Use
